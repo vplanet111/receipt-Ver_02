@@ -1,0 +1,6 @@
+{
+  "name": "Smart AI Ledger",
+  "description": "OCR 카메라 영수증 자동 분석과 AI 맞춤 소비 리포트, 예산 계획 및 다각적 차트 분석, 세금 공제 요약을 지원하는 스마트 가계부 어플리케이션",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
